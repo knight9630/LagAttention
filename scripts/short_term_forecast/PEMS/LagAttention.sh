@@ -15,7 +15,7 @@ use_delay=False
 python -u run.py \
   --task_name long_term_forecast \
   --is_training 1 \
-  --root_path ./data/PEMS/ \
+  --root_path ../TimeMixer/data/PEMS/ \
   --data_path PEMS03.csv \
   --model_id PEMS03_$seq_len'_'96 \
   --model $model_name \
@@ -50,7 +50,7 @@ python -u run.py \
 python -u run.py \
   --task_name long_term_forecast \
   --is_training 1 \
-  --root_path ./data/PEMS/ \
+  --root_path ../TimeMixer/data/PEMS/ \
   --data_path PEMS04.csv \
   --model_id PEMS04_$seq_len'_'192 \
   --model $model_name \
@@ -85,7 +85,7 @@ python -u run.py \
 python -u run.py \
   --task_name long_term_forecast \
   --is_training 1 \
-  --root_path ./data/PEMS/ \
+  --root_path ../TimeMixer/data/PEMS/ \
   --data_path PEMS07.csv \
   --model_id PEMS07_$seq_len'_'336 \
   --model $model_name \
@@ -119,7 +119,7 @@ python -u run.py \
 python -u run.py \
   --task_name long_term_forecast \
   --is_training 1 \
-  --root_path ./data/PEMS/ \
+  --root_path ../TimeMixer/data/PEMS/ \
   --data_path PEMS08.csv \
   --model_id PEMS08_$seq_len'_'720 \
   --model $model_name \

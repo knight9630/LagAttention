@@ -15,7 +15,7 @@ gapdis=20
 python -u run.py \
   --task_name long_term_forecast \
   --is_training 1 \
-  --root_path ./data/exchange_rate/ \
+  --root_path ../TimeMixer/data/exchange_rate/ \
   --data_path exchange_rate.csv \
   --model_id Exchange_$seq_len'_'720 \
   --model $model_name \

@@ -14,7 +14,7 @@ gapdis=6
 python -u run.py \
   --task_name long_term_forecast \
   --is_training 1 \
-  --root_path ./data/illness/ \
+  --root_path ../TimeMixer/data/illness/ \
   --data_path national_illness.csv \
   --model_id ili_36_24 \
   --model $model_name \
